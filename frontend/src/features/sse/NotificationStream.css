@@ -1,0 +1,150 @@
+.sse-container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+}
+
+.sse-header {
+  margin-bottom: 1.5rem;
+}
+
+.sse-header h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.sse-description {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.connection-status {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.connection-status .connected {
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.connection-status .disconnected {
+  color: #f44336;
+  font-weight: 500;
+}
+
+.notification-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.clear-button {
+  padding: 0.5rem 1rem;
+  background: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.clear-button:hover {
+  background: #cc0000;
+}
+
+.notification-count {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.notification-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.notification-empty {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.3s ease-out;
+}
+
+.notification-item.connected-notification {
+  background: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.notification-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-message {
+  color: #333;
+  margin-bottom: 0.25rem;
+  word-wrap: break-word;
+}
+
+.notification-time {
+  font-size: 0.75rem;
+  color: #999;
+}
+
+.sse-info {
+  padding: 1rem;
+  background: #f0f0ff;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.sse-info p {
+  margin: 0.5rem 0;
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
